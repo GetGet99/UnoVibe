@@ -104,7 +104,7 @@ High-level goals/design:
   Windows only, `net10.0-windows10.0.26100.0` (WinUI) — the csproj gates the second TFM behind
   `$(OS) == 'Windows_NT'`.
 - **QuickMarkup** (versions pinned in `Directory.Packages.props`, currently a
-  locally-packed build of the upstream `wt-master` repo): `QuickMarkup.Uno` for non-Windows
+  locally-packed build of the upstream QuickMarkup repo): `QuickMarkup.Uno` for non-Windows
   targets, **`QuickMarkup.WinUI`** + **`Microsoft.WindowsAppSDK`** for `net10.0-windows`.
   Uses central package management.
 - Only external package references: `QuickMarkup.Uno`, `Markdig`, and `ColorCode.Core`

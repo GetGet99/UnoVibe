@@ -7,9 +7,9 @@ behavior, QuickMarkup syntax) or a Windows dev environment where these paths are
 These source checkouts exist only on the Linux dev machine — a Windows dev environment does **not**
 have them cloned, so don't assume these paths (or the answers they give) are available there.
 
-- **QuickMarkup source**: `/mnt/Data/Codes/QuickMarkup/wt-master/`
+- **QuickMarkup source**: `/mnt/Data/Codes/QuickMarkup/`
   — read this to understand markup syntax, the source generator, and what binds compile.
-  Its own skill: `/mnt/Data/Codes/QuickMarkup/wt-master/.agents/skills/quickmarkup/SKILL.md`
+  Its own skill: `/mnt/Data/Codes/QuickMarkup/.agents/skills/quickmarkup/SKILL.md`
   and `docs/qm-language.md`.
 - **Uno Platform source**: `/mnt/Data/Codes/.GitHubClone/uno/`
   — useful for platform API behavior.
